@@ -1,3 +1,5 @@
+
+{
 {
   entities: {
     servers: {
@@ -22,4 +24,5 @@
     messageForm: ["message body cannot be blank"],
   },
   session: { currentUserId: 1}
+}
 }
