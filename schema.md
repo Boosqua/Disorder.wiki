@@ -19,6 +19,7 @@
 |:-------------|:---------------:|:-----------------------------|
 |`id`          |integer          |not null, primary key.        |
 |`author_id`   |integer          |not null, indexed, foreign key|
+|`content`.    |text             |not null |
 |`channel_id`  |integer          |indexed, foreign key          |
 |`created_at`  |datetime         |not null|
 |`updated_at`  |datetime         |not null|
@@ -50,4 +51,4 @@
 |`created_at`  |datetime         |not null|
 |`updated_at`  |datetime         |not null|
 * `server_id` references `server`
-* index on `server_id`
+* index on `[server_id, channel_name], unique: true`
