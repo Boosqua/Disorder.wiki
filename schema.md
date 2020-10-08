@@ -19,7 +19,7 @@
 |:-------------|:---------------:|:-----------------------------|
 |`id`          |integer          |not null, primary key.        |
 |`author_id`   |integer          |not null, indexed, foreign key|
-|`server_id`   |integer          |indexed, foreign key          |
+|`channel_id`  |integer          |indexed, foreign key          |
 |`created_at`  |datetime         |not null|
 |`updated_at`  |datetime         |not null|
 * `author_id` references `users`
@@ -42,10 +42,11 @@
 * index on `members_id`
 
 ## `channels`
-| column name | data type |details |
-|:------------|:---------:|:-------|
-|`id`         |integer    |not null, primary key|
-|`server_id`  |integer    |not null, indexed, foreign key|
+| column name  | data type |details |
+|:-------------|:---------:|:-------|
+|`id`          |integer    |not null, primary key|
+|`channel_name`|string     |not null, indexed |
+|`server_id`   |integer    |not null, indexed, foreign key|
 |`created_at`  |datetime         |not null|
 |`updated_at`  |datetime         |not null|
 * `server_id` references `server`
