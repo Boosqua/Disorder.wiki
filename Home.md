@@ -1,7 +1,5 @@
 Welcome to the Disorder wiki!
 
- # **DisOrder Design Documents **
-
 ***
 
 [DisOrder Live (not really)](https://github.com/Boosqua/Disorder/wiki/Home)
