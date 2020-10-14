@@ -2,7 +2,7 @@ Welcome to the Disorder wiki!
 
 ***
 
-[DisOrder Live (not really)](https://dis-order.herokuapp.com/#/)
+[DisOrder Live](https://dis-order.herokuapp.com/#/)
 
 * [MVP list](https://github.com/Boosqua/Disorder/wiki/MVP-List)
 * [Schema](https://github.com/Boosqua/Disorder/wiki/schema)
